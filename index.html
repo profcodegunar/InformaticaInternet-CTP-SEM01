@@ -1,0 +1,1557 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Informática e Internet - Material de Estudios</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#5D5CDE',
+                        dark: '#181818'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .fade-in {
+            animation: fadeIn 0.5s ease-in;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .computer-animation {
+            animation: pulse 2s infinite;
+        }
+        .generation-timeline {
+            position: relative;
+        }
+        .generation-timeline::before {
+            content: '';
+            position: absolute;
+            left: 20px;
+            top: 0;
+            bottom: 0;
+            width: 2px;
+            background: linear-gradient(to bottom, #5D5CDE, #3B82F6);
+        }
+        .timeline-item {
+            position: relative;
+            padding-left: 50px;
+            margin-bottom: 30px;
+        }
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: 14px;
+            top: 20px;
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background: #5D5CDE;
+            border: 3px solid white;
+            box-shadow: 0 0 0 3px #5D5CDE;
+        }
+    </style>
+</head>
+<body class="bg-white dark:bg-dark text-gray-900 dark:text-white">
+    <!-- Header -->
+    <header class="bg-primary text-white shadow-lg sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-4">
+            <div class="flex items-center justify-between">
+                <h1 class="text-2xl font-bold">📚 Informática e Internet</h1>
+                <div class="text-sm italic">
+                    "El conocimiento es poder, la tecnología es el futuro"
+                </div>
+            </div>
+            <nav class="mt-4">
+                <div class="flex flex-wrap gap-2 md:gap-4">
+                    <button onclick="showSection('inicio')" class="nav-btn bg-white bg-opacity-20 hover:bg-opacity-30 px-3 py-2 rounded text-sm transition-all">🏠 Inicio</button>
+                    <button onclick="showSection('informatica')" class="nav-btn bg-white bg-opacity-20 hover:bg-opacity-30 px-3 py-2 rounded text-sm transition-all">💻 Informática</button>
+                    <button onclick="showSection('computadora')" class="nav-btn bg-white bg-opacity-20 hover:bg-opacity-30 px-3 py-2 rounded text-sm transition-all">🖥️ Computadoras</button>
+                    <button onclick="showSection('historia')" class="nav-btn bg-white bg-opacity-20 hover:bg-opacity-30 px-3 py-2 rounded text-sm transition-all">📖 Historia</button>
+                    <button onclick="showSection('hardware')" class="nav-btn bg-white bg-opacity-20 hover:bg-opacity-30 px-3 py-2 rounded text-sm transition-all">🔧 Hardware</button>
+                    <button onclick="showSection('software')" class="nav-btn bg-white bg-opacity-20 hover:bg-opacity-30 px-3 py-2 rounded text-sm transition-all">📱 Software</button>
+                    <button onclick="showSection('examen')" class="nav-btn bg-white bg-opacity-20 hover:bg-opacity-30 px-3 py-2 rounded text-sm transition-all">📝 Examen</button>
+                    <button onclick="showSection('actividades')" class="nav-btn bg-white bg-opacity-20 hover:bg-opacity-30 px-3 py-2 rounded text-sm transition-all">📋 Actividades</button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-4 py-8">
+        <!-- Inicio Section -->
+        <section id="inicio" class="section-content fade-in">
+            <div class="text-center mb-8">
+                <h2 class="text-4xl font-bold mb-4 text-primary">Bienvenidos al Mundo de la Informática</h2>
+                <p class="text-xl text-gray-600 dark:text-gray-300 mb-8">"El futuro pertenece a quienes entienden la tecnología"</p>
+                
+                <div class="computer-animation inline-block mb-8">
+                    <svg width="200" height="150" viewBox="0 0 200 150" class="mx-auto">
+                        <rect x="20" y="40" width="120" height="80" rx="5" fill="#5D5CDE" stroke="#3B82F6" stroke-width="2"/>
+                        <rect x="30" y="50" width="100" height="60" rx="3" fill="#1E293B"/>
+                        <rect x="70" y="120" width="20" height="15" fill="#6B7280"/>
+                        <rect x="40" y="135" width="80" height="5" rx="2" fill="#6B7280"/>
+                        <circle cx="140" cy="55" r="2" fill="#10B981"/>
+                        <circle cx="140" cy="65" r="2" fill="#F59E0B"/>
+                        <circle cx="140" cy="75" r="2" fill="#EF4444"/>
+                    </svg>
+                </div>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="bg-gradient-to-br from-blue-500 to-purple-600 text-white p-6 rounded-lg shadow-lg">
+                    <h3 class="text-xl font-bold mb-3">🎯 Objetivos del Curso</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li>• Comprender los fundamentos de la informática</li>
+                        <li>• Conocer la evolución de las computadoras</li>
+                        <li>• Distinguir hardware y software</li>
+                        <li>• Aplicar conocimientos en proyectos prácticos</li>
+                    </ul>
+                </div>
+                
+                <div class="bg-gradient-to-br from-green-500 to-teal-600 text-white p-6 rounded-lg shadow-lg">
+                    <h3 class="text-xl font-bold mb-3">📚 Contenidos</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li>• Informática e Internet</li>
+                        <li>• Tipos de computadoras</li>
+                        <li>• Historia y generaciones</li>
+                        <li>• Hardware y Software</li>
+                    </ul>
+                </div>
+                
+                <div class="bg-gradient-to-br from-orange-500 to-red-600 text-white p-6 rounded-lg shadow-lg">
+                    <h3 class="text-xl font-bold mb-3">🏆 Evaluación</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li>• Examen teórico: 40%</li>
+                        <li>• Trabajos grupales: 30%</li>
+                        <li>• Tareas de investigación: 20%</li>
+                        <li>• Participación: 10%</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Informática Section -->
+        <section id="informatica" class="section-content hidden">
+            <h2 class="text-3xl font-bold mb-6 text-primary">📡 Informática e Internet</h2>
+            
+            <div class="grid md:grid-cols-2 gap-8 mb-8">
+                <div class="bg-gray-50 dark:bg-gray-800 p-6 rounded-lg">
+                    <h3 class="text-2xl font-bold mb-4 text-green-600">¿Qué es la Informática?</h3>
+                    <p class="mb-4">La <strong>informática</strong> es la ciencia que estudia el tratamiento automático de la información mediante el uso de computadoras y sistemas digitales.</p>
+                    <div class="bg-blue-100 dark:bg-blue-900 p-4 rounded-lg">
+                        <h4 class="font-bold mb-2">Características principales:</h4>
+                        <ul class="list-disc list-inside space-y-1">
+                            <li>Procesamiento de datos</li>
+                            <li>Almacenamiento de información</li>
+                            <li>Comunicación digital</li>
+                            <li>Automatización de procesos</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="bg-gray-50 dark:bg-gray-800 p-6 rounded-lg">
+                    <h3 class="text-2xl font-bold mb-4 text-blue-600">🌐 Internet</h3>
+                    <p class="mb-4">Internet es una red global de computadoras interconectadas que permite la comunicación y el intercambio de información a nivel mundial.</p>
+                    <div class="bg-green-100 dark:bg-green-900 p-4 rounded-lg">
+                        <h4 class="font-bold mb-2">Servicios de Internet:</h4>
+                        <ul class="list-disc list-inside space-y-1">
+                            <li>World Wide Web (WWW)</li>
+                            <li>Correo electrónico</li>
+                            <li>Redes sociales</li>
+                            <li>Comercio electrónico</li>
+                            <li>Streaming de video</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-gradient-to-r from-purple-500 to-pink-500 text-white p-6 rounded-lg mb-6">
+                <h3 class="text-xl font-bold mb-4">🔗 Conceptos Fundamentales</h3>
+                <div class="grid md:grid-cols-3 gap-4">
+                    <div class="bg-white bg-opacity-20 p-4 rounded">
+                        <h4 class="font-bold">Datos</h4>
+                        <p class="text-sm">Información en bruto sin procesar</p>
+                    </div>
+                    <div class="bg-white bg-opacity-20 p-4 rounded">
+                        <h4 class="font-bold">Información</h4>
+                        <p class="text-sm">Datos procesados y organizados</p>
+                    </div>
+                    <div class="bg-white bg-opacity-20 p-4 rounded">
+                        <h4 class="font-bold">Conocimiento</h4>
+                        <p class="text-sm">Información aplicada con experiencia</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-yellow-50 dark:bg-yellow-900 p-6 rounded-lg">
+                <h3 class="text-xl font-bold mb-4 text-yellow-800 dark:text-yellow-200">💡 Ejemplos Prácticos</h3>
+                <div class="grid md:grid-cols-2 gap-4">
+                    <div>
+                        <h4 class="font-bold mb-2">En la Educación:</h4>
+                        <ul class="list-disc list-inside space-y-1 text-sm">
+                            <li>Plataformas e-learning</li>
+                            <li>Bibliotecas digitales</li>
+                            <li>Simuladores educativos</li>
+                            <li>Videoconferencias</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="font-bold mb-2">En los Negocios:</h4>
+                        <ul class="list-disc list-inside space-y-1 text-sm">
+                            <li>Sistemas de gestión</li>
+                            <li>Comercio electrónico</li>
+                            <li>Marketing digital</li>
+                            <li>Trabajo remoto</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Computadora Section -->
+        <section id="computadora" class="section-content hidden">
+            <h2 class="text-3xl font-bold mb-6 text-primary">🖥️ La Computadora y sus Tipos</h2>
+            
+            <div class="bg-gradient-to-r from-blue-600 to-purple-600 text-white p-6 rounded-lg mb-8">
+                <h3 class="text-2xl font-bold mb-4">¿Qué es una Computadora?</h3>
+                <p class="text-lg">Una computadora es una máquina electrónica capaz de recibir, procesar, almacenar y transmitir información de forma automática mediante programas.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6 mb-8">
+                <div class="bg-gray-50 dark:bg-gray-800 p-6 rounded-lg border-l-4 border-blue-500">
+                    <h3 class="text-xl font-bold mb-3 text-blue-600">🖥️ Computadoras de Escritorio</h3>
+                    <p class="mb-3">Equipos fijos diseñados para uso en oficinas y hogares.</p>
+                    <div class="text-sm">
+                        <strong>Características:</strong>
+                        <ul class="list-disc list-inside mt-2 space-y-1">
+                            <li>Alto rendimiento</li>
+                            <li>Fácil actualización</li>
+                            <li>Múltiples puertos</li>
+                            <li>Pantallas grandes</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="bg-gray-50 dark:bg-gray-800 p-6 rounded-lg border-l-4 border-green-500">
+                    <h3 class="text-xl font-bold mb-3 text-green-600">💻 Laptops/Portátiles</h3>
+                    <p class="mb-3">Computadoras compactas y transportables.</p>
+                    <div class="text-sm">
+                        <strong>Características:</strong>
+                        <ul class="list-disc list-inside mt-2 space-y-1">
+                            <li>Portabilidad</li>
+                            <li>Batería integrada</li>
+                            <li>Pantalla incorporada</li>
+                            <li>WiFi integrado</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="bg-gray-50 dark:bg-gray-800 p-6 rounded-lg border-l-4 border-purple-500">
+                    <h3 class="text-xl font-bold mb-3 text-purple-600">📱 Dispositivos Móviles</h3>
+                    <p class="mb-3">Smartphones, tablets y dispositivos inteligentes.</p>
+                    <div class="text-sm">
+                        <strong>Características:</strong>
+                        <ul class="list-disc list-inside mt-2 space-y-1">
+                            <li>Pantalla táctil</li>
+                            <li>Conectividad 4G/5G</li>
+                            <li>Aplicaciones móviles</li>
+                            <li>Sensores integrados</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="bg-gray-50 dark:bg-gray-800 p-6 rounded-lg border-l-4 border-red-500">
+                    <h3 class="text-xl font-bold mb-3 text-red-600">🏢 Servidores</h3>
+                    <p class="mb-3">Computadoras especializadas para servicios de red.</p>
+                    <div class="text-sm">
+                        <strong>Características:</strong>
+                        <ul class="list-disc list-inside mt-2 space-y-1">
+                            <li>Alta disponibilidad</li>
+                            <li>Múltiples procesadores</li>
+                            <li>Gran capacidad de almacenamiento</li>
+                            <li>Sistemas redundantes</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="bg-gray-50 dark:bg-gray-800 p-6 rounded-lg border-l-4 border-yellow-500">
+                    <h3 class="text-xl font-bold mb-3 text-yellow-600">🔬 Supercomputadoras</h3>
+                    <p class="mb-3">Equipos de máximo rendimiento para cálculos complejos.</p>
+                    <div class="text-sm">
+                        <strong>Características:</strong>
+                        <ul class="list-disc list-inside mt-2 space-y-1">
+                            <li>Procesamiento paralelo masivo</li>
+                            <li>Investigación científica</li>
+                            <li>Simulaciones complejas</li>
+                            <li>Inteligencia artificial</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="bg-gray-50 dark:bg-gray-800 p-6 rounded-lg border-l-4 border-indigo-500">
+                    <h3 class="text-xl font-bold mb-3 text-indigo-600">🎮 Computadoras Especializadas</h3>
+                    <p class="mb-3">Equipos diseñados para propósitos específicos.</p>
+                    <div class="text-sm">
+                        <strong>Ejemplos:</strong>
+                        <ul class="list-disc list-inside mt-2 space-y-1">
+                            <li>Consolas de videojuegos</li>
+                            <li>Sistemas embebidos</li>
+                            <li>Computadoras industriales</li>
+                            <li>Sistemas de control</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-gray-100 dark:bg-gray-700 p-6 rounded-lg">
+                <h3 class="text-xl font-bold mb-4">📊 Comparación de Tipos de Computadoras</h3>
+                <div class="overflow-x-auto">
+                    <table class="w-full text-sm">
+                        <thead>
+                            <tr class="bg-primary text-white">
+                                <th class="p-2 text-left">Tipo</th>
+                                <th class="p-2 text-left">Portabilidad</th>
+                                <th class="p-2 text-left">Rendimiento</th>
+                                <th class="p-2 text-left">Costo</th>
+                                <th class="p-2 text-left">Uso Principal</th>
+                            </tr>
+                        </thead>
+                        <tbody class="bg-white dark:bg-gray-800">
+                            <tr class="border-b dark:border-gray-600">
+                                <td class="p-2 font-medium">Desktop</td>
+                                <td class="p-2">Baja</td>
+                                <td class="p-2">Alto</td>
+                                <td class="p-2">Medio</td>
+                                <td class="p-2">Oficina/Hogar</td>
+                            </tr>
+                            <tr class="border-b dark:border-gray-600">
+                                <td class="p-2 font-medium">Laptop</td>
+                                <td class="p-2">Alta</td>
+                                <td class="p-2">Medio</td>
+                                <td class="p-2">Medio-Alto</td>
+                                <td class="p-2">Trabajo móvil</td>
+                            </tr>
+                            <tr class="border-b dark:border-gray-600">
+                                <td class="p-2 font-medium">Móvil</td>
+                                <td class="p-2">Muy Alta</td>
+                                <td class="p-2">Medio</td>
+                                <td class="p-2">Variado</td>
+                                <td class="p-2">Comunicación</td>
+                            </tr>
+                            <tr class="border-b dark:border-gray-600">
+                                <td class="p-2 font-medium">Servidor</td>
+                                <td class="p-2">Muy Baja</td>
+                                <td class="p-2">Muy Alto</td>
+                                <td class="p-2">Alto</td>
+                                <td class="p-2">Servicios de red</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- Historia Section -->
+        <section id="historia" class="section-content hidden">
+            <h2 class="text-3xl font-bold mb-6 text-primary">📖 Historia de la Computadora y sus Generaciones</h2>
+            
+            <div class="bg-gradient-to-r from-indigo-600 to-purple-600 text-white p-6 rounded-lg mb-8">
+                <h3 class="text-2xl font-bold mb-4">🕰️ Evolución de las Computadoras</h3>
+                <p class="text-lg">La historia de las computadoras se divide en generaciones basadas en los avances tecnológicos en componentes y arquitectura.</p>
+            </div>
+
+            <div class="generation-timeline">
+                <div class="timeline-item">
+                    <div class="bg-red-50 dark:bg-red-900 p-6 rounded-lg border border-red-200 dark:border-red-700">
+                        <h3 class="text-2xl font-bold mb-3 text-red-600">Primera Generación (1940-1956)</h3>
+                        <h4 class="text-lg font-semibold mb-2">🔌 Tubos de Vacío</h4>
+                        <div class="grid md:grid-cols-2 gap-4">
+                            <div>
+                                <p class="mb-3">Las primeras computadoras utilizaban tubos de vacío como componentes principales.</p>
+                                <strong>Características:</strong>
+                                <ul class="list-disc list-inside mt-2 space-y-1">
+                                    <li>Enormes en tamaño (habitaciones completas)</li>
+                                    <li>Consumo de energía muy alto</li>
+                                    <li>Generaban mucho calor</li>
+                                    <li>Programación en lenguaje máquina</li>
+                                    <li>Uso de tarjetas perforadas</li>
+                                </ul>
+                            </div>
+                            <div>
+                                <strong>Ejemplos importantes:</strong>
+                                <ul class="list-disc list-inside mt-2 space-y-1">
+                                    <li><strong>ENIAC (1946):</strong> Primera computadora digital electrónica</li>
+                                    <li><strong>UNIVAC I (1951):</strong> Primera computadora comercial</li>
+                                    <li><strong>EDVAC:</strong> Concepto de programa almacenado</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="bg-orange-50 dark:bg-orange-900 p-6 rounded-lg border border-orange-200 dark:border-orange-700">
+                        <h3 class="text-2xl font-bold mb-3 text-orange-600">Segunda Generación (1956-1963)</h3>
+                        <h4 class="text-lg font-semibold mb-2">🔧 Transistores</h4>
+                        <div class="grid md:grid-cols-2 gap-4">
+                            <div>
+                                <p class="mb-3">Los transistores reemplazaron a los tubos de vacío, revolucionando la informática.</p>
+                                <strong>Características:</strong>
+                                <ul class="list-disc list-inside mt-2 space-y-1">
+                                    <li>Más pequeñas y confiables</li>
+                                    <li>Menor consumo de energía</li>
+                                    <li>Menos calor generado</li>
+                                    <li>Primeros lenguajes de programación (COBOL, FORTRAN)</li>
+                                    <li>Sistemas operativos básicos</li>
+                                </ul>
+                            </div>
+                            <div>
+                                <strong>Ejemplos importantes:</strong>
+                                <ul class="list-disc list-inside mt-2 space-y-1">
+                                    <li><strong>IBM 1401:</strong> Popular en negocios</li>
+                                    <li><strong>IBM 7094:</strong> Para aplicaciones científicas</li>
+                                    <li><strong>PDP-1:</strong> Primera minicomputadora</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="bg-yellow-50 dark:bg-yellow-900 p-6 rounded-lg border border-yellow-200 dark:border-yellow-700">
+                        <h3 class="text-2xl font-bold mb-3 text-yellow-600">Tercera Generación (1964-1971)</h3>
+                        <h4 class="text-lg font-semibold mb-2">🔬 Circuitos Integrados</h4>
+                        <div class="grid md:grid-cols-2 gap-4">
+                            <div>
+                                <p class="mb-3">Los circuitos integrados permitieron miniaturización y mayor eficiencia.</p>
+                                <strong>Características:</strong>
+                                <ul class="list-disc list-inside mt-2 space-y-1">
+                                    <li>Múltiples transistores en un chip</li>
+                                    <li>Mayor velocidad de procesamiento</li>
+                                    <li>Computadoras más pequeñas</li>
+                                    <li>Multiprogramación</li>
+                                    <li>Terminales remotas</li>
+                                </ul>
+                            </div>
+                            <div>
+                                <strong>Ejemplos importantes:</strong>
+                                <ul class="list-disc list-inside mt-2 space-y-1">
+                                    <li><strong>IBM System/360:</strong> Familia de computadoras compatibles</li>
+                                    <li><strong>DEC PDP-8:</strong> Primera minicomputadora exitosa</li>
+                                    <li><strong>CDC 6600:</strong> Supercomputadora más rápida de su época</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="bg-green-50 dark:bg-green-900 p-6 rounded-lg border border-green-200 dark:border-green-700">
+                        <h3 class="text-2xl font-bold mb-3 text-green-600">Cuarta Generación (1971-1980)</h3>
+                        <h4 class="text-lg font-semibold mb-2">💻 Microprocesadores</h4>
+                        <div class="grid md:grid-cols-2 gap-4">
+                            <div>
+                                <p class="mb-3">El microprocesador revolucionó la industria y dio nacimiento a las computadoras personales.</p>
+                                <strong>Características:</strong>
+                                <ul class="list-disc list-inside mt-2 space-y-1">
+                                    <li>CPU completa en un solo chip</li>
+                                    <li>Computadoras personales</li>
+                                    <li>Sistemas operativos avanzados</li>
+                                    <li>Interfaces gráficas básicas</li>
+                                    <li>Redes de computadoras</li>
+                                </ul>
+                            </div>
+                            <div>
+                                <strong>Ejemplos importantes:</strong>
+                                <ul class="list-disc list-inside mt-2 space-y-1">
+                                    <li><strong>Intel 4004 (1971):</strong> Primer microprocesador</li>
+                                    <li><strong>Altair 8800:</strong> Primera PC comercial</li>
+                                    <li><strong>Apple II:</strong> Primera PC exitosa masivamente</li>
+                                    <li><strong>IBM PC (1981):</strong> Estándar de la industria</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="bg-blue-50 dark:bg-blue-900 p-6 rounded-lg border border-blue-200 dark:border-blue-700">
+                        <h3 class="text-2xl font-bold mb-3 text-blue-600">Quinta Generación (1980-presente)</h3>
+                        <h4 class="text-lg font-semibold mb-2">🧠 Inteligencia Artificial</h4>
+                        <div class="grid md:grid-cols-2 gap-4">
+                            <div>
+                                <p class="mb-3">Enfoque en inteligencia artificial, procesamiento paralelo y computación cuántica.</p>
+                                <strong>Características:</strong>
+                                <ul class="list-disc list-inside mt-2 space-y-1">
+                                    <li>Procesamiento paralelo masivo</li>
+                                    <li>Inteligencia artificial</li>
+                                    <li>Redes neuronales</li>
+                                    <li>Computación cuántica</li>
+                                    <li>Internet y computación en la nube</li>
+                                </ul>
+                            </div>
+                            <div>
+                                <strong>Desarrollos actuales:</strong>
+                                <ul class="list-disc list-inside mt-2 space-y-1">
+                                    <li><strong>Machine Learning:</strong> Aprendizaje automático</li>
+                                    <li><strong>IoT:</strong> Internet de las cosas</li>
+                                    <li><strong>Blockchain:</strong> Tecnología distribuida</li>
+                                    <li><strong>Computación cuántica:</strong> IBM Q, Google Quantum</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-purple-100 dark:bg-purple-900 p-6 rounded-lg mt-8">
+                <h3 class="text-xl font-bold mb-4 text-purple-800 dark:text-purple-200">🔮 Futuro de las Computadoras</h3>
+                <div class="grid md:grid-cols-3 gap-4">
+                    <div class="text-center">
+                        <h4 class="font-bold mb-2">Computación Cuántica</h4>
+                        <p class="text-sm">Procesamiento exponencialmente más rápido para problemas complejos</p>
+                    </div>
+                    <div class="text-center">
+                        <h4 class="font-bold mb-2">IA Avanzada</h4>
+                        <p class="text-sm">Sistemas que superan la inteligencia humana en múltiples áreas</p>
+                    </div>
+                    <div class="text-center">
+                        <h4 class="font-bold mb-2">Computación Biológica</h4>
+                        <p class="text-sm">Sistemas que imitan el funcionamiento del cerebro humano</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Hardware Section -->
+        <section id="hardware" class="section-content hidden">
+            <h2 class="text-3xl font-bold mb-6 text-primary">🔧 Hardware</h2>
+            
+            <div class="bg-gradient-to-r from-red-600 to-orange-600 text-white p-6 rounded-lg mb-8">
+                <h3 class="text-2xl font-bold mb-4">¿Qué es el Hardware?</h3>
+                <p class="text-lg">El hardware son todos los componentes físicos y tangibles de una computadora que se pueden tocar y ver.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6 mb-8">
+                <div class="bg-gray-50 dark:bg-gray-800 p-6 rounded-lg border-l-4 border-blue-500">
+                    <h3 class="text-xl font-bold mb-3 text-blue-600">🧠 Procesador (CPU)</h3>
+                    <p class="mb-3">Unidad Central de Procesamiento - "cerebro" de la computadora.</p>
+                    <div class="text-sm">
+                        <strong>Funciones:</strong>
+                        <ul class="list-disc list-inside mt-2 space-y-1">
+                            <li>Ejecutar instrucciones</li>
+                            <li>Realizar cálculos</li>
+                            <li>Controlar otros componentes</li>
+                            <li>Gestionar memoria</li>
+                        </ul>
+                        <div class="mt-3 bg-blue-100 dark:bg-blue-900 p-2 rounded">
+                            <strong>Ejemplos:</strong> Intel Core i7, AMD Ryzen 7, Apple M1
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-gray-50 dark:bg-gray-800 p-6 rounded-lg border-l-4 border-green-500">
+                    <h3 class="text-xl font-bold mb-3 text-green-600">🧮 Memoria RAM</h3>
+                    <p class="mb-3">Memoria de Acceso Aleatorio - almacenamiento temporal de datos.</p>
+                    <div class="text-sm">
+                        <strong>Características:</strong>
+                        <ul class="list-disc list-inside mt-2 space-y-1">
+                            <li>Volátil (se borra al apagar)</li>
+                            <li>Acceso rápido</li>
+                            <li>Almacena programas en ejecución</li>
+                            <li>Medida en GB</li>
+                        </ul>
+                        <div class="mt-3 bg-green-100 dark:bg-green-900 p-2 rounded">
+                            <strong>Tipos:</strong> DDR4, DDR5, LPDDR4
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-gray-50 dark:bg-gray-800 p-6 rounded-lg border-l-4 border-purple-500">
+                    <h3 class="text-xl font-bold mb-3 text-purple-600">💾 Almacenamiento</h3>
+                    <p class="mb-3">Dispositivos para guardar datos de forma permanente.</p>
+                    <div class="text-sm">
+                        <strong>Tipos:</strong>
+                        <ul class="list-disc list-inside mt-2 space-y-1">
+                            <li>HDD (Disco Duro)</li>
+                            <li>SSD (Estado Sólido)</li>
+                            <li>NVMe (Muy rápido)</li>
+                            <li>Almacenamiento óptico</li>
+                        </ul>
+                        <div class="mt-3 bg-purple-100 dark:bg-purple-900 p-2 rounded">
+                            <strong>Capacidades:</strong> 256GB - 8TB+
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-gray-50 dark:bg-gray-800 p-6 rounded-lg border-l-4 border-red-500">
+                    <h3 class="text-xl font-bold mb-3 text-red-600">🎮 Tarjeta Gráfica (GPU)</h3>
+                    <p class="mb-3">Procesa y renderiza imágenes, videos y gráficos.</p>
+                    <div class="text-sm">
+                        <strong>Usos:</strong>
+                        <ul class="list-disc list-inside mt-2 space-y-1">
+                            <li>Juegos y entretenimiento</li>
+                            <li>Diseño gráfico</li>
+                            <li>Inteligencia artificial</li>
+                            <li>Minería de criptomonedas</li>
+                        </ul>
+                        <div class="mt-3 bg-red-100 dark:bg-red-900 p-2 rounded">
+                            <strong>Marcas:</strong> NVIDIA, AMD, Intel
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-gray-50 dark:bg-gray-800 p-6 rounded-lg border-l-4 border-yellow-500">
+                    <h3 class="text-xl font-bold mb-3 text-yellow-600">⚡ Fuente de Poder</h3>
+                    <p class="mb-3">Convierte corriente alterna en corriente continua.</p>
+                    <div class="text-sm">
+                        <strong>Características:</strong>
+                        <ul class="list-disc list-inside mt-2 space-y-1">
+                            <li>Alimenta todos los componentes</li>
+                            <li>Diferentes potencias (300W-1000W+)</li>
+                            <li>Certificaciones de eficiencia</li>
+                            <li>Protecciones integradas</li>
+                        </ul>
+                        <div class="mt-3 bg-yellow-100 dark:bg-yellow-900 p-2 rounded">
+                            <strong>Certificaciones:</strong> 80+ Bronze, Gold, Platinum
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-gray-50 dark:bg-gray-800 p-6 rounded-lg border-l-4 border-indigo-500">
+                    <h3 class="text-xl font-bold mb-3 text-indigo-600">🔌 Tarjeta Madre</h3>
+                    <p class="mb-3">Placa principal que conecta todos los componentes.</p>
+                    <div class="text-sm">
+                        <strong>Elementos:</strong>
+                        <ul class="list-disc list-inside mt-2 space-y-1">
+                            <li>Socket del procesador</li>
+                            <li>Ranuras de memoria</li>
+                            <li>Slots de expansión</li>
+                            <li>Conectores de alimentación</li>
+                        </ul>
+                        <div class="mt-3 bg-indigo-100 dark:bg-indigo-900 p-2 rounded">
+                            <strong>Formatos:</strong> ATX, Micro-ATX, Mini-ITX
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-gray-100 dark:bg-gray-700 p-6 rounded-lg mb-8">
+                <h3 class="text-xl font-bold mb-4">🔗 Periféricos de Hardware</h3>
+                <div class="grid md:grid-cols-3 gap-6">
+                    <div>
+                        <h4 class="font-bold mb-2 text-blue-600">Dispositivos de Entrada</h4>
+                        <ul class="list-disc list-inside space-y-1 text-sm">
+                            <li>Teclado</li>
+                            <li>Mouse/Ratón</li>
+                            <li>Micrófono</li>
+                            <li>Cámara web</li>
+                            <li>Scanner</li>
+                            <li>Touchpad</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="font-bold mb-2 text-green-600">Dispositivos de Salida</h4>
+                        <ul class="list-disc list-inside space-y-1 text-sm">
+                            <li>Monitor/Pantalla</li>
+                            <li>Impresora</li>
+                            <li>Altavoces</li>
+                            <li>Auriculares</li>
+                            <li>Proyector</li>
+                            <li>Plotter</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="font-bold mb-2 text-purple-600">Dispositivos de E/S</h4>
+                        <ul class="list-disc list-inside space-y-1 text-sm">
+                            <li>Pantalla táctil</li>
+                            <li>Unidades USB</li>
+                            <li>Disco duro externo</li>
+                            <li>Router/Modem</li>
+                            <li>Joystick/Gamepad</li>
+                            <li>Tablet gráfica</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-orange-50 dark:bg-orange-900 p-6 rounded-lg">
+                <h3 class="text-xl font-bold mb-4 text-orange-800 dark:text-orange-200">💡 Factores a Considerar al Elegir Hardware</h3>
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div>
+                        <h4 class="font-bold mb-2">Rendimiento</h4>
+                        <ul class="list-disc list-inside space-y-1 text-sm">
+                            <li>Velocidad del procesador (GHz)</li>
+                            <li>Cantidad de núcleos</li>
+                            <li>Cantidad de RAM</li>
+                            <li>Tipo de almacenamiento</li>
+                            <li>Potencia gráfica</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="font-bold mb-2">Compatibilidad</h4>
+                        <ul class="list-disc list-inside space-y-1 text-sm">
+                            <li>Socket del procesador</li>
+                            <li>Tipo de memoria soportada</li>
+                            <li>Conectores disponibles</li>
+                            <li>Espacio físico disponible</li>
+                            <li>Requisitos de alimentación</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Software Section -->
+        <section id="software" class="section-content hidden">
+            <h2 class="text-3xl font-bold mb-6 text-primary">📱 Software</h2>
+            
+            <div class="bg-gradient-to-r from-green-600 to-blue-600 text-white p-6 rounded-lg mb-8">
+                <h3 class="text-2xl font-bold mb-4">¿Qué es el Software?</h3>
+                <p class="text-lg">El software son todas las instrucciones, programas y datos que le dicen al hardware qué hacer y cómo hacerlo.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8 mb-8">
+                <div class="bg-blue-50 dark:bg-blue-900 p-6 rounded-lg">
+                    <h3 class="text-2xl font-bold mb-4 text-blue-600">🖥️ Software de Sistema</h3>
+                    <p class="mb-4">Software fundamental que gestiona los recursos del hardware y proporciona servicios básicos.</p>
+                    
+                    <div class="space-y-4">
+                        <div class="bg-white dark:bg-blue-800 p-4 rounded">
+                            <h4 class="font-bold mb-2">Sistema Operativo</h4>
+                            <p class="text-sm mb-2">Gestiona recursos y proporciona interfaz usuario-hardware.</p>
+                            <div class="text-xs">
+                                <strong>Ejemplos:</strong>
+                                <ul class="list-disc list-inside mt-1">
+                                    <li>Windows 11</li>
+                                    <li>macOS Ventura</li>
+                                    <li>Ubuntu Linux</li>
+                                    <li>Android</li>
+                                    <li>iOS</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <div class="bg-white dark:bg-blue-800 p-4 rounded">
+                            <h4 class="font-bold mb-2">Controladores (Drivers)</h4>
+                            <p class="text-sm mb-2">Permiten que el SO comunique con dispositivos específicos.</p>
+                            <div class="text-xs">
+                                <strong>Ejemplos:</strong> Drivers de impresora, gráficos, audio, red
+                            </div>
+                        </div>
+                        
+                        <div class="bg-white dark:bg-blue-800 p-4 rounded">
+                            <h4 class="font-bold mb-2">Utilidades del Sistema</h4>
+                            <p class="text-sm mb-2">Herramientas para mantenimiento y optimización.</p>
+                            <div class="text-xs">
+                                <strong>Ejemplos:</strong> Antivirus, desfragmentador, limpieza de disco
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-green-50 dark:bg-green-900 p-6 rounded-lg">
+                    <h3 class="text-2xl font-bold mb-4 text-green-600">🎯 Software de Aplicación</h3>
+                    <p class="mb-4">Programas diseñados para que los usuarios realicen tareas específicas.</p>
+                    
+                    <div class="space-y-4">
+                        <div class="bg-white dark:bg-green-800 p-4 rounded">
+                            <h4 class="font-bold mb-2">Productividad</h4>
+                            <p class="text-sm mb-2">Herramientas para trabajo y estudio.</p>
+                            <div class="text-xs">
+                                <strong>Ejemplos:</strong>
+                                <ul class="list-disc list-inside mt-1">
+                                    <li>Microsoft Office</li>
+                                    <li>Google Workspace</li>
+                                    <li>Adobe Creative Suite</li>
+                                    <li>LibreOffice</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <div class="bg-white dark:bg-green-800 p-4 rounded">
+                            <h4 class="font-bold mb-2">Entretenimiento</h4>
+                            <p class="text-sm mb-2">Aplicaciones para ocio y diversión.</p>
+                            <div class="text-xs">
+                                <strong>Ejemplos:</strong> Juegos, reproductores de música/video, streaming
+                            </div>
+                        </div>
+                        
+                        <div class="bg-white dark:bg-green-800 p-4 rounded">
+                            <h4 class="font-bold mb-2">Educativo</h4>
+                            <p class="text-sm mb-2">Software para aprendizaje y enseñanza.</p>
+                            <div class="text-xs">
+                                <strong>Ejemplos:</strong> Simuladores, plataformas e-learning, idiomas
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-purple-50 dark:bg-purple-900 p-6 rounded-lg mb-8">
+                <h3 class="text-2xl font-bold mb-4 text-purple-600">🛠️ Software de Programación</h3>
+                <p class="mb-4">Herramientas para crear, desarrollar y mantener otros programas de software.</p>
+                
+                <div class="grid md:grid-cols-3 gap-4">
+                    <div class="bg-white dark:bg-purple-800 p-4 rounded">
+                        <h4 class="font-bold mb-2">Editores de Código</h4>
+                        <ul class="text-sm list-disc list-inside">
+                            <li>Visual Studio Code</li>
+                            <li>Sublime Text</li>
+                            <li>Atom</li>
+                            <li>Notepad++</li>
+                        </ul>
+                    </div>
+                    <div class="bg-white dark:bg-purple-800 p-4 rounded">
+                        <h4 class="font-bold mb-2">IDEs</h4>
+                        <ul class="text-sm list-disc list-inside">
+                            <li>IntelliJ IDEA</li>
+                            <li>Eclipse</li>
+                            <li>Xcode</li>
+                            <li>Android Studio</li>
+                        </ul>
+                    </div>
+                    <div class="bg-white dark:bg-purple-800 p-4 rounded">
+                        <h4 class="font-bold mb-2">Compiladores</h4>
+                        <ul class="text-sm list-disc list-inside">
+                            <li>GCC</li>
+                            <li>Clang</li>
+                            <li>MSVC</li>
+                            <li>JVM</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8 mb-8">
+                <div class="bg-red-50 dark:bg-red-900 p-6 rounded-lg">
+                    <h3 class="text-xl font-bold mb-4 text-red-600">🏢 Software Propietario</h3>
+                    <p class="mb-3">Software con código cerrado y licencias comerciales.</p>
+                    <div class="space-y-2">
+                        <div><strong>Características:</strong></div>
+                        <ul class="list-disc list-inside text-sm space-y-1">
+                            <li>Código fuente no disponible</li>
+                            <li>Licencias de pago</li>
+                            <li>Soporte técnico oficial</li>
+                            <li>Actualizaciones controladas</li>
+                        </ul>
+                        <div class="mt-3 bg-red-100 dark:bg-red-800 p-2 rounded text-sm">
+                            <strong>Ejemplos:</strong> Windows, Microsoft Office, Adobe Photoshop, AutoCAD
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-green-50 dark:bg-green-900 p-6 rounded-lg">
+                    <h3 class="text-xl font-bold mb-4 text-green-600">🆓 Software Libre/Open Source</h3>
+                    <p class="mb-3">Software con código abierto y licencias libres.</p>
+                    <div class="space-y-2">
+                        <div><strong>Características:</strong></div>
+                        <ul class="list-disc list-inside text-sm space-y-1">
+                            <li>Código fuente disponible</li>
+                            <li>Uso gratuito</li>
+                            <li>Modificación permitida</li>
+                            <li>Distribución libre</li>
+                        </ul>
+                        <div class="mt-3 bg-green-100 dark:bg-green-800 p-2 rounded text-sm">
+                            <strong>Ejemplos:</strong> Linux, LibreOffice, GIMP, Firefox, VLC
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-gray-100 dark:bg-gray-700 p-6 rounded-lg mb-8">
+                <h3 class="text-xl font-bold mb-4">📊 Categorías de Software por Función</h3>
+                <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-4">
+                    <div class="text-center">
+                        <div class="bg-blue-500 text-white p-3 rounded-lg mb-2">
+                            <h4 class="font-bold">💼 Empresarial</h4>
+                        </div>
+                        <ul class="text-sm">
+                            <li>ERP</li>
+                            <li>CRM</li>
+                            <li>Contabilidad</li>
+                            <li>Nómina</li>
+                        </ul>
+                    </div>
+                    <div class="text-center">
+                        <div class="bg-green-500 text-white p-3 rounded-lg mb-2">
+                            <h4 class="font-bold">🎨 Creatividad</h4>
+                        </div>
+                        <ul class="text-sm">
+                            <li>Diseño gráfico</li>
+                            <li>Edición video</li>
+                            <li>Audio</li>
+                            <li>3D/Animación</li>
+                        </ul>
+                    </div>
+                    <div class="text-center">
+                        <div class="bg-purple-500 text-white p-3 rounded-lg mb-2">
+                            <h4 class="font-bold">🔧 Utilidades</h4>
+                        </div>
+                        <ul class="text-sm">
+                            <li>Compresión</li>
+                            <li>Seguridad</li>
+                            <li>Limpieza</li>
+                            <li>Backup</li>
+                        </ul>
+                    </div>
+                    <div class="text-center">
+                        <div class="bg-orange-500 text-white p-3 rounded-lg mb-2">
+                            <h4 class="font-bold">🌐 Web</h4>
+                        </div>
+                        <ul class="text-sm">
+                            <li>Navegadores</li>
+                            <li>Correo</li>
+                            <li>FTP</li>
+                            <li>Chat</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-yellow-50 dark:bg-yellow-900 p-6 rounded-lg">
+                <h3 class="text-xl font-bold mb-4 text-yellow-800 dark:text-yellow-200">⚖️ Diferencias Hardware vs Software</h3>
+                <div class="overflow-x-auto">
+                    <table class="w-full text-sm">
+                        <thead>
+                            <tr class="bg-primary text-white">
+                                <th class="p-3 text-left">Aspecto</th>
+                                <th class="p-3 text-left">Hardware</th>
+                                <th class="p-3 text-left">Software</th>
+                            </tr>
+                        </thead>
+                        <tbody class="bg-white dark:bg-gray-800">
+                            <tr class="border-b dark:border-gray-600">
+                                <td class="p-3 font-medium">Naturaleza</td>
+                                <td class="p-3">Físico, tangible</td>
+                                <td class="p-3">Lógico, intangible</td>
+                            </tr>
+                            <tr class="border-b dark:border-gray-600">
+                                <td class="p-3 font-medium">Fallos</td>
+                                <td class="p-3">Desgaste físico</td>
+                                <td class="p-3">Errores de código</td>
+                            </tr>
+                            <tr class="border-b dark:border-gray-600">
+                                <td class="p-3 font-medium">Actualización</td>
+                                <td class="p-3">Reemplazo físico</td>
+                                <td class="p-3">Instalación/descarga</td>
+                            </tr>
+                            <tr class="border-b dark:border-gray-600">
+                                <td class="p-3 font-medium">Costo</td>
+                                <td class="p-3">Inversión inicial alta</td>
+                                <td class="p-3">Licencias/suscripciones</td>
+                            </tr>
+                            <tr>
+                                <td class="p-3 font-medium">Dependencia</td>
+                                <td class="p-3">Necesita software para funcionar</td>
+                                <td class="p-3">Necesita hardware para ejecutarse</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- Examen Section -->
+        <section id="examen" class="section-content hidden">
+            <h2 class="text-3xl font-bold mb-6 text-primary">📝 Examen de Informática e Internet</h2>
+            
+            <div class="bg-blue-50 dark:bg-blue-900 p-6 rounded-lg mb-8">
+                <h3 class="text-xl font-bold mb-4 text-blue-600">Instrucciones</h3>
+                <ul class="list-disc list-inside space-y-2">
+                    <li>El examen consta de 15 preguntas de selección múltiple</li>
+                    <li>Cada pregunta vale 1 punto, para un total de 15 puntos</li>
+                    <li>Selecciona la respuesta que consideres correcta</li>
+                    <li>Al finalizar, podrás ver tu calificación y las respuestas correctas</li>
+                </ul>
+            </div>
+
+            <div id="exam-container">
+                <div id="exam-questions" class="space-y-6"></div>
+                
+                <div class="mt-8 text-center">
+                    <button id="submit-exam" onclick="submitExam()" class="bg-primary text-white px-8 py-3 rounded-lg font-bold hover:bg-blue-600 transition-colors">
+                        Enviar Examen
+                    </button>
+                </div>
+                
+                <div id="exam-results" class="hidden mt-8"></div>
+            </div>
+        </section>
+
+        <!-- Actividades Section -->
+        <section id="actividades" class="section-content hidden">
+            <h2 class="text-3xl font-bold mb-6 text-primary">📋 Actividades y Tareas</h2>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Trabajos Grupales -->
+                <div class="bg-green-50 dark:bg-green-900 p-6 rounded-lg">
+                    <h3 class="text-2xl font-bold mb-4 text-green-600">👥 Trabajos Grupales</h3>
+                    
+                    <div class="space-y-4">
+                        <div class="bg-white dark:bg-green-800 p-4 rounded-lg border-l-4 border-green-500">
+                            <h4 class="font-bold mb-2">Proyecto 1: Línea de Tiempo Tecnológica</h4>
+                            <p class="text-sm mb-2"><strong>Equipos:</strong> 4-5 estudiantes</p>
+                            <p class="text-sm mb-2"><strong>Objetivo:</strong> Crear una línea de tiempo interactiva sobre la evolución de las computadoras.</p>
+                            <div class="text-xs">
+                                <strong>Entregables:</strong>
+                                <ul class="list-disc list-inside mt-1">
+                                    <li>Presentación digital (PowerPoint/Prezi)</li>
+                                    <li>Línea de tiempo visual</li>
+                                    <li>Investigación de al menos 10 eventos importantes</li>
+                                    <li>Presentación oral de 15 minutos</li>
+                                </ul>
+                                <p class="mt-2"><strong>Fecha límite:</strong> 2 semanas</p>
+                            </div>
+                        </div>
+                        
+                        <div class="bg-white dark:bg-green-800 p-4 rounded-lg border-l-4 border-green-500">
+                            <h4 class="font-bold mb-2">Proyecto 2: Comparación de Sistemas Operativos</h4>
+                            <p class="text-sm mb-2"><strong>Equipos:</strong> 3-4 estudiantes</p>
+                            <p class="text-sm mb-2"><strong>Objetivo:</strong> Analizar y comparar diferentes sistemas operativos.</p>
+                            <div class="text-xs">
+                                <strong>Entregables:</strong>
+                                <ul class="list-disc list-inside mt-1">
+                                    <li>Informe escrito de 10 páginas</li>
+                                    <li>Tabla comparativa detallada</li>
+                                    <li>Demo práctica de cada SO</li>
+                                    <li>Recomendaciones por tipo de usuario</li>
+                                </ul>
+                                <p class="mt-2"><strong>Fecha límite:</strong> 3 semanas</p>
+                            </div>
+                        </div>
+                        
+                        <div class="bg-white dark:bg-green-800 p-4 rounded-lg border-l-4 border-green-500">
+                            <h4 class="font-bold mb-2">Proyecto 3: Configuración de Hardware</h4>
+                            <p class="text-sm mb-2"><strong>Equipos:</strong> 2-3 estudiantes</p>
+                            <p class="text-sm mb-2"><strong>Objetivo:</strong> Diseñar la configuración ideal de una computadora para diferentes usos.</p>
+                            <div class="text-xs">
+                                <strong>Entregables:</strong>
+                                <ul class="list-disc list-inside mt-1">
+                                    <li>3 configuraciones: Oficina, Gaming, Diseño</li>
+                                    <li>Justificación técnica de cada componente</li>
+                                    <li>Presupuesto detallado</li>
+                                    <li>Presentación con especificaciones</li>
+                                </ul>
+                                <p class="mt-2"><strong>Fecha límite:</strong> 2 semanas</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tareas de Investigación -->
+                <div class="bg-purple-50 dark:bg-purple-900 p-6 rounded-lg">
+                    <h3 class="text-2xl font-bold mb-4 text-purple-600">🔍 Tareas de Investigación Individual</h3>
+                    
+                    <div class="space-y-4">
+                        <div class="bg-white dark:bg-purple-800 p-4 rounded-lg border-l-4 border-purple-500">
+                            <h4 class="font-bold mb-2">Tarea 1: Tendencias Tecnológicas 2025</h4>
+                            <p class="text-sm mb-2"><strong>Objetivo:</strong> Investigar las principales tendencias tecnológicas actuales.</p>
+                            <div class="text-xs">
+                                <strong>Requisitos:</strong>
+                                <ul class="list-disc list-inside mt-1">
+                                    <li>Ensayo de 5 páginas</li>
+                                    <li>Mínimo 8 fuentes confiables</li>
+                                    <li>Análisis de impacto social</li>
+                                    <li>Conclusiones personales</li>
+                                </ul>
+                                <p class="mt-2"><strong>Fecha límite:</strong> 1 semana</p>
+                            </div>
+                        </div>
+                        
+                        <div class="bg-white dark:bg-purple-800 p-4 rounded-lg border-l-4 border-purple-500">
+                            <h4 class="font-bold mb-2">Tarea 2: Historia de Internet</h4>
+                            <p class="text-sm mb-2"><strong>Objetivo:</strong> Investigar la evolución de Internet desde ARPANET hasta la actualidad.</p>
+                            <div class="text-xs">
+                                <strong>Requisitos:</strong>
+                                <ul class="list-disc list-inside mt-1">
+                                    <li>Línea de tiempo detallada</li>
+                                    <li>Personajes clave y sus contribuciones</li>
+                                    <li>Hitos tecnológicos importantes</li>
+                                    <li>Impacto en la sociedad</li>
+                                </ul>
+                                <p class="mt-2"><strong>Fecha límite:</strong> 10 días</p>
+                            </div>
+                        </div>
+                        
+                        <div class="bg-white dark:bg-purple-800 p-4 rounded-lg border-l-4 border-purple-500">
+                            <h4 class="font-bold mb-2">Tarea 3: Comparación Software Libre vs Propietario</h4>
+                            <p class="text-sm mb-2"><strong>Objetivo:</strong> Analizar ventajas y desventajas de cada modelo de software.</p>
+                            <div class="text-xs">
+                                <strong>Requisitos:</strong>
+                                <ul class="list-disc list-inside mt-1">
+                                    <li>Tabla comparativa detallada</li>
+                                    <li>Casos de estudio específicos</li>
+                                    <li>Análisis económico</li>
+                                    <li>Recomendaciones por contexto</li>
+                                </ul>
+                                <p class="mt-2"><strong>Fecha límite:</strong> 1 semana</p>
+                            </div>
+                        </div>
+                        
+                        <div class="bg-white dark:bg-purple-800 p-4 rounded-lg border-l-4 border-purple-500">
+                            <h4 class="font-bold mb-2">Tarea 4: Seguridad Informática</h4>
+                            <p class="text-sm mb-2"><strong>Objetivo:</strong> Investigar amenazas actuales y medidas de protección.</p>
+                            <div class="text-xs">
+                                <strong>Requisitos:</strong>
+                                <ul class="list-disc list-inside mt-1">
+                                    <li>Catálogo de amenazas actuales</li>
+                                    <li>Medidas preventivas</li>
+                                    <li>Herramientas de seguridad</li>
+                                    <li>Casos reales de ataques</li>
+                                </ul>
+                                <p class="mt-2"><strong>Fecha límite:</strong> 2 semanas</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Criterios de Evaluación -->
+            <div class="mt-8 bg-yellow-50 dark:bg-yellow-900 p-6 rounded-lg">
+                <h3 class="text-xl font-bold mb-4 text-yellow-800 dark:text-yellow-200">📊 Criterios de Evaluación</h3>
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div>
+                        <h4 class="font-bold mb-2">Trabajos Grupales (30%)</h4>
+                        <ul class="text-sm list-disc list-inside space-y-1">
+                            <li>Calidad del contenido (40%)</li>
+                            <li>Presentación y diseño (25%)</li>
+                            <li>Trabajo en equipo (20%)</li>
+                            <li>Puntualidad en entrega (15%)</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="font-bold mb-2">Tareas Individuales (20%)</h4>
+                        <ul class="text-sm list-disc list-inside space-y-1">
+                            <li>Profundidad de investigación (35%)</li>
+                            <li>Calidad de fuentes (25%)</li>
+                            <li>Redacción y estructura (25%)</li>
+                            <li>Originalidad y análisis (15%)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Recursos Recomendados -->
+            <div class="mt-8 bg-blue-50 dark:bg-blue-900 p-6 rounded-lg">
+                <h3 class="text-xl font-bold mb-4 text-blue-600">📚 Recursos Recomendados para Investigación</h3>
+                <div class="grid md:grid-cols-3 gap-4">
+                    <div>
+                        <h4 class="font-bold mb-2">Sitios Web Académicos</h4>
+                        <ul class="text-sm space-y-1">
+                            <li>• IEEE Computer Society</li>
+                            <li>• ACM Digital Library</li>
+                            <li>• MIT Technology Review</li>
+                            <li>• Stanford CS Department</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="font-bold mb-2">Fuentes Especializadas</h4>
+                        <ul class="text-sm space-y-1">
+                            <li>• TechCrunch</li>
+                            <li>• Ars Technica</li>
+                            <li>• Wired Magazine</li>
+                            <li>• Computer History Museum</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="font-bold mb-2">Documentación Técnica</h4>
+                        <ul class="text-sm space-y-1">
+                            <li>• Intel Developer Zone</li>
+                            <li>• Microsoft Docs</li>
+                            <li>• Linux Documentation</li>
+                            <li>• Mozilla Developer Network</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8 mt-12">
+        <div class="container mx-auto px-4 text-center">
+            <div class="mb-4">
+                <h3 class="text-xl font-bold mb-2">💻 "El futuro pertenece a quienes aprenden hoy" 🚀</h3>
+                <p class="text-gray-300">Domina la tecnología y construye el mañana</p>
+            </div>
+            <div class="border-t border-gray-600 pt-4">
+                <p class="text-lg font-semibold">INSTRUCTOR: GUNAR CASTRO IÑIGO - 2025</p>
+                <p class="text-gray-400 text-sm mt-2">Material de Estudios - Informática e Internet</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Dark mode support
+        if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+            document.documentElement.classList.add('dark');
+        }
+        window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', event => {
+            if (event.matches) {
+                document.documentElement.classList.add('dark');
+            } else {
+                document.documentElement.classList.remove('dark');
+            }
+        });
+
+        // Navigation
+        function showSection(sectionId) {
+            // Hide all sections
+            const sections = document.querySelectorAll('.section-content');
+            sections.forEach(section => {
+                section.classList.add('hidden');
+            });
+            
+            // Show selected section
+            const targetSection = document.getElementById(sectionId);
+            if (targetSection) {
+                targetSection.classList.remove('hidden');
+                targetSection.classList.add('fade-in');
+            }
+            
+            // Update nav buttons
+            const navButtons = document.querySelectorAll('.nav-btn');
+            navButtons.forEach(btn => {
+                btn.classList.remove('bg-white', 'bg-opacity-40');
+                btn.classList.add('bg-white', 'bg-opacity-20');
+            });
+            
+            // Highlight active button
+            const activeBtn = event.target;
+            activeBtn.classList.remove('bg-opacity-20');
+            activeBtn.classList.add('bg-opacity-40');
+
+            // Initialize exam if exam section is shown
+            if (sectionId === 'examen') {
+                initializeExam();
+            }
+        }
+
+        // Exam Questions
+        const examQuestions = [
+            {
+                question: "¿Qué es la informática?",
+                options: [
+                    "Solo el estudio de computadoras",
+                    "La ciencia que estudia el tratamiento automático de la información",
+                    "Un tipo de software",
+                    "Una marca de computadoras"
+                ],
+                correct: 1
+            },
+            {
+                question: "¿Cuál fue la primera generación de computadoras caracterizada por?",
+                options: [
+                    "Transistores",
+                    "Circuitos integrados",
+                    "Tubos de vacío",
+                    "Microprocesadores"
+                ],
+                correct: 2
+            },
+            {
+                question: "¿Qué significa CPU?",
+                options: [
+                    "Computer Processing Unit",
+                    "Central Processing Unit",
+                    "Central Program Unit",
+                    "Computer Program Unit"
+                ],
+                correct: 1
+            },
+            {
+                question: "La memoria RAM es:",
+                options: [
+                    "Memoria permanente",
+                    "Memoria volátil",
+                    "Un tipo de procesador",
+                    "Software del sistema"
+                ],
+                correct: 1
+            },
+            {
+                question: "¿Cuál de estos es un ejemplo de software de sistema?",
+                options: [
+                    "Microsoft Word",
+                    "Photoshop",
+                    "Windows 11",
+                    "Google Chrome"
+                ],
+                correct: 2
+            },
+            {
+                question: "¿Qué generación introdujo los microprocesadores?",
+                options: [
+                    "Primera generación",
+                    "Segunda generación",
+                    "Tercera generación",
+                    "Cuarta generación"
+                ],
+                correct: 3
+            },
+            {
+                question: "Un ejemplo de hardware es:",
+                options: [
+                    "Sistema operativo",
+                    "Antivirus",
+                    "Tarjeta madre",
+                    "Navegador web"
+                ],
+                correct: 2
+            },
+            {
+                question: "El software libre se caracteriza por:",
+                options: [
+                    "Ser gratuito pero sin código fuente",
+                    "Tener código fuente disponible y libertad de modificación",
+                    "Solo funcionar en Linux",
+                    "No tener actualizaciones"
+                ],
+                correct: 1
+            },
+            {
+                question: "¿Cuál es la función principal de una GPU?",
+                options: [
+                    "Almacenar datos",
+                    "Procesar gráficos e imágenes",
+                    "Conectar a internet",
+                    "Alimentar la computadora"
+                ],
+                correct: 1
+            },
+            {
+                question: "ENIAC fue:",
+                options: [
+                    "Un lenguaje de programación",
+                    "La primera computadora digital electrónica",
+                    "Un sistema operativo",
+                    "Un tipo de memoria"
+                ],
+                correct: 1
+            },
+            {
+                question: "¿Qué almacena la información de manera permanente?",
+                options: [
+                    "RAM",
+                    "CPU",
+                    "Disco duro",
+                    "Cache"
+                ],
+                correct: 2
+            },
+            {
+                question: "Los transistores reemplazaron a:",
+                options: [
+                    "Los circuitos integrados",
+                    "Los microprocesadores",
+                    "Los tubos de vacío",
+                    "Las memorias"
+                ],
+                correct: 2
+            },
+            {
+                question: "Un ejemplo de software de aplicación es:",
+                options: [
+                    "Windows",
+                    "Driver de impresora",
+                    "Microsoft Excel",
+                    "BIOS"
+                ],
+                correct: 2
+            },
+            {
+                question: "¿Qué significa WWW?",
+                options: [
+                    "World Wide Web",
+                    "World Wide Work",
+                    "Web Wide World",
+                    "World Web Wide"
+                ],
+                correct: 0
+            },
+            {
+                question: "La quinta generación de computadoras se enfoca en:",
+                options: [
+                    "Tubos de vacío",
+                    "Transistores",
+                    "Inteligencia artificial",
+                    "Circuitos integrados"
+                ],
+                correct: 2
+            }
+        ];
+
+        let currentExamState = {
+            answers: {},
+            submitted: false
+        };
+
+        function initializeExam() {
+            if (currentExamState.submitted) return;
+            
+            const questionsContainer = document.getElementById('exam-questions');
+            questionsContainer.innerHTML = '';
+            
+            examQuestions.forEach((q, index) => {
+                const questionDiv = document.createElement('div');
+                questionDiv.className = 'bg-gray-50 dark:bg-gray-800 p-6 rounded-lg border';
+                
+                questionDiv.innerHTML = `
+                    <h4 class="font-bold text-lg mb-4">${index + 1}. ${q.question}</h4>
+                    <div class="space-y-2">
+                        ${q.options.map((option, optionIndex) => `
+                            <label class="flex items-center space-x-3 cursor-pointer hover:bg-gray-100 dark:hover:bg-gray-700 p-2 rounded">
+                                <input type="radio" name="question_${index}" value="${optionIndex}" 
+                                       onchange="saveAnswer(${index}, ${optionIndex})"
+                                       class="w-4 h-4 text-primary">
+                                <span>${String.fromCharCode(65 + optionIndex)}. ${option}</span>
+                            </label>
+                        `).join('')}
+                    </div>
+                `;
+                
+                questionsContainer.appendChild(questionDiv);
+            });
+        }
+
+        function saveAnswer(questionIndex, answerIndex) {
+            currentExamState.answers[questionIndex] = answerIndex;
+        }
+
+        function submitExam() {
+            if (currentExamState.submitted) return;
+            
+            const totalQuestions = examQuestions.length;
+            const answeredQuestions = Object.keys(currentExamState.answers).length;
+            
+            if (answeredQuestions < totalQuestions) {
+                showCustomAlert(`Has respondido ${answeredQuestions} de ${totalQuestions} preguntas. ¿Estás seguro de enviar el examen?`, () => {
+                    processExamResults();
+                });
+                return;
+            }
+            
+            processExamResults();
+        }
+
+        function processExamResults() {
+            currentExamState.submitted = true;
+            
+            let correctAnswers = 0;
+            const results = [];
+            
+            examQuestions.forEach((q, index) => {
+                const userAnswer = currentExamState.answers[index];
+                const isCorrect = userAnswer === q.correct;
+                if (isCorrect) correctAnswers++;
+                
+                results.push({
+                    question: q.question,
+                    userAnswer: userAnswer !== undefined ? q.options[userAnswer] : 'No respondida',
+                    correctAnswer: q.options[q.correct],
+                    isCorrect: isCorrect
+                });
+            });
+            
+            const score = (correctAnswers / examQuestions.length) * 100;
+            displayResults(correctAnswers, examQuestions.length, score, results);
+            
+            // Disable form
+            const inputs = document.querySelectorAll('#exam-questions input');
+            inputs.forEach(input => input.disabled = true);
+            document.getElementById('submit-exam').style.display = 'none';
+        }
+
+        function displayResults(correct, total, score, results) {
+            const resultsContainer = document.getElementById('exam-results');
+            
+            let gradeColor = 'text-red-600';
+            let gradeText = 'Necesitas estudiar más';
+            
+            if (score >= 90) {
+                gradeColor = 'text-green-600';
+                gradeText = 'Excelente';
+            } else if (score >= 80) {
+                gradeColor = 'text-blue-600';
+                gradeText = 'Muy bien';
+            } else if (score >= 70) {
+                gradeColor = 'text-yellow-600';
+                gradeText = 'Bien';
+            } else if (score >= 60) {
+                gradeColor = 'text-orange-600';
+                gradeText = 'Suficiente';
+            }
+            
+            resultsContainer.innerHTML = `
+                <div class="bg-gradient-to-r from-blue-500 to-purple-600 text-white p-6 rounded-lg">
+                    <h3 class="text-2xl font-bold mb-4">📊 Resultados del Examen</h3>
+                    <div class="grid md:grid-cols-3 gap-4 mb-6">
+                        <div class="text-center">
+                            <div class="text-3xl font-bold">${correct}/${total}</div>
+                            <div class="text-sm">Respuestas Correctas</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-3xl font-bold">${score.toFixed(1)}%</div>
+                            <div class="text-sm">Calificación</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-xl font-bold ${gradeColor}">${gradeText}</div>
+                            <div class="text-sm">Evaluación</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="mt-6 space-y-4">
+                    <h4 class="text-xl font-bold">📋 Revisión de Respuestas</h4>
+                    ${results.map((result, index) => `
+                        <div class="bg-gray-50 dark:bg-gray-800 p-4 rounded-lg border-l-4 ${result.isCorrect ? 'border-green-500' : 'border-red-500'}">
+                            <h5 class="font-bold mb-2">${index + 1}. ${result.question}</h5>
+                            <div class="grid md:grid-cols-2 gap-4 text-sm">
+                                <div>
+                                    <strong>Tu respuesta:</strong> 
+                                    <span class="${result.isCorrect ? 'text-green-600' : 'text-red-600'}">${result.userAnswer}</span>
+                                </div>
+                                <div>
+                                    <strong>Respuesta correcta:</strong> 
+                                    <span class="text-green-600">${result.correctAnswer}</span>
+                                </div>
+                            </div>
+                        </div>
+                    `).join('')}
+                </div>
+            `;
+            
+            resultsContainer.classList.remove('hidden');
+        }
+
+        function showCustomAlert(message, onConfirm) {
+            const modal = document.createElement('div');
+            modal.className = 'fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-50';
+            modal.innerHTML = `
+                <div class="bg-white dark:bg-gray-800 p-6 rounded-lg shadow-lg max-w-md w-full mx-4">
+                    <p class="text-gray-700 dark:text-gray-300 mb-6">${message}</p>
+                    <div class="flex justify-end space-x-3">
+                        <button class="px-4 py-2 text-gray-600 dark:text-gray-400 hover:bg-gray-100 dark:hover:bg-gray-700 rounded" onclick="this.closest('.fixed').remove()">Cancelar</button>
+                        <button class="px-4 py-2 bg-primary text-white hover:bg-blue-600 rounded" onclick="this.closest('.fixed').remove(); if(${!!onConfirm}) (${onConfirm})()">Continuar</button>
+                    </div>
+                </div>
+            `;
+            document.body.appendChild(modal);
+        }
+
+        // Initialize with home section
+        document.addEventListener('DOMContentLoaded', function() {
+            showSection('inicio');
+        });
+    </script>
+</body>
+</html>
